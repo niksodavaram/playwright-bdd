@@ -1,0 +1,153 @@
+# Page snapshot
+
+```yaml
+- link:
+  - /url: admin.htm
+  - img
+- link "ParaBank":
+  - /url: index.htm
+  - img "ParaBank"
+- paragraph: Experience the difference
+- list:
+  - listitem: Solutions
+  - listitem:
+    - link "About Us":
+      - /url: about.htm
+  - listitem:
+    - link "Services":
+      - /url: services.htm
+  - listitem:
+    - link "Products":
+      - /url: http://www.parasoft.com/jsp/products.jsp
+  - listitem:
+    - link "Locations":
+      - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+  - listitem:
+    - link "Admin Page":
+      - /url: admin.htm
+- list:
+  - listitem:
+    - link "home":
+      - /url: index.htm
+  - listitem:
+    - link "about":
+      - /url: about.htm
+  - listitem:
+    - link "contact":
+      - /url: contact.htm
+- heading "Customer Login" [level=2]
+- paragraph: Username
+- textbox
+- paragraph: Password
+- textbox
+- button "Log In"
+- paragraph:
+  - link "Forgot login info?":
+    - /url: lookup.htm
+- paragraph:
+  - link "Register":
+    - /url: register.htm
+- heading "Signing up is easy!" [level=1]
+- paragraph: If you have an account with us you can sign-up for free instant online access. You will have to provide some personal information.
+- table:
+  - rowgroup:
+    - 'row "First Name: Ariane"':
+      - cell "First Name:"
+      - cell "Ariane":
+        - textbox: Ariane
+      - cell
+    - 'row "Last Name: Sipes"':
+      - cell "Last Name:"
+      - cell "Sipes":
+        - textbox: Sipes
+      - cell
+    - 'row "Address: 8038 Gibson Mall"':
+      - cell "Address:"
+      - cell "8038 Gibson Mall":
+        - textbox: 8038 Gibson Mall
+      - cell
+    - 'row "City: Grand Rapids"':
+      - cell "City:"
+      - cell "Grand Rapids":
+        - textbox: Grand Rapids
+      - cell
+    - 'row "State: Florida"':
+      - cell "State:"
+      - cell "Florida":
+        - textbox: Florida
+      - cell
+    - 'row "Zip Code: 97651-7097"':
+      - cell "Zip Code:"
+      - cell "97651-7097":
+        - textbox: 97651-7097
+      - cell
+    - 'row "Phone #: (753) 726-7892 x21368"':
+      - 'cell "Phone #:"'
+      - cell "(753) 726-7892 x21368":
+        - textbox: (753) 726-7892 x21368
+      - cell
+    - 'row "SSN: 681856735"':
+      - cell "SSN:"
+      - cell "681856735":
+        - textbox: "681856735"
+      - cell
+    - row:
+      - cell
+    - 'row "Username: Ariane.Sipes537 This username already exists."':
+      - cell "Username:"
+      - cell "Ariane.Sipes537":
+        - textbox: Ariane.Sipes537
+      - cell "This username already exists."
+    - row "Password:":
+      - cell "Password:"
+      - cell:
+        - textbox
+      - cell
+    - row "Confirm:":
+      - cell "Confirm:"
+      - cell:
+        - textbox
+      - cell
+    - row "Register":
+      - cell
+      - cell "Register":
+        - button "Register"
+- list:
+  - listitem:
+    - link "Home":
+      - /url: index.htm
+    - text: "|"
+  - listitem:
+    - link "About Us":
+      - /url: about.htm
+    - text: "|"
+  - listitem:
+    - link "Services":
+      - /url: services.htm
+    - text: "|"
+  - listitem:
+    - link "Products":
+      - /url: http://www.parasoft.com/jsp/products.jsp
+    - text: "|"
+  - listitem:
+    - link "Locations":
+      - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+    - text: "|"
+  - listitem:
+    - link "Forum":
+      - /url: http://forums.parasoft.com/
+    - text: "|"
+  - listitem:
+    - link "Site Map":
+      - /url: sitemap.htm
+    - text: "|"
+  - listitem:
+    - link "Contact Us":
+      - /url: contact.htm
+- paragraph: © Parasoft. All rights reserved.
+- list:
+  - listitem: "Visit us at:"
+  - listitem:
+    - link "www.parasoft.com":
+      - /url: http://www.parasoft.com/
+```

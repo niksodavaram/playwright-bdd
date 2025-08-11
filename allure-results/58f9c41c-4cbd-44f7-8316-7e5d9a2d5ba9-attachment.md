@@ -1,0 +1,153 @@
+# Page snapshot
+
+```yaml
+- link:
+  - /url: admin.htm
+  - img
+- link "ParaBank":
+  - /url: index.htm
+  - img "ParaBank"
+- paragraph: Experience the difference
+- list:
+  - listitem: Solutions
+  - listitem:
+    - link "About Us":
+      - /url: about.htm
+  - listitem:
+    - link "Services":
+      - /url: services.htm
+  - listitem:
+    - link "Products":
+      - /url: http://www.parasoft.com/jsp/products.jsp
+  - listitem:
+    - link "Locations":
+      - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+  - listitem:
+    - link "Admin Page":
+      - /url: admin.htm
+- list:
+  - listitem:
+    - link "home":
+      - /url: index.htm
+  - listitem:
+    - link "about":
+      - /url: about.htm
+  - listitem:
+    - link "contact":
+      - /url: contact.htm
+- heading "Customer Login" [level=2]
+- paragraph: Username
+- textbox
+- paragraph: Password
+- textbox
+- button "Log In"
+- paragraph:
+  - link "Forgot login info?":
+    - /url: lookup.htm
+- paragraph:
+  - link "Register":
+    - /url: register.htm
+- heading "Signing up is easy!" [level=1]
+- paragraph: If you have an account with us you can sign-up for free instant online access. You will have to provide some personal information.
+- table:
+  - rowgroup:
+    - 'row "First Name: Norwood"':
+      - cell "First Name:"
+      - cell "Norwood":
+        - textbox: Norwood
+      - cell
+    - 'row "Last Name: Weber"':
+      - cell "Last Name:"
+      - cell "Weber":
+        - textbox: Weber
+      - cell
+    - 'row "Address: 130 W Division Street"':
+      - cell "Address:"
+      - cell "130 W Division Street":
+        - textbox: 130 W Division Street
+      - cell
+    - 'row "City: Edina"':
+      - cell "City:"
+      - cell "Edina":
+        - textbox: Edina
+      - cell
+    - 'row "State: Alaska"':
+      - cell "State:"
+      - cell "Alaska":
+        - textbox: Alaska
+      - cell
+    - 'row "Zip Code: 53208"':
+      - cell "Zip Code:"
+      - cell "53208":
+        - textbox: "53208"
+      - cell
+    - 'row "Phone #: 782.325.7379 x6137"':
+      - 'cell "Phone #:"'
+      - cell "782.325.7379 x6137":
+        - textbox: 782.325.7379 x6137
+      - cell
+    - 'row "SSN: 387788052"':
+      - cell "SSN:"
+      - cell "387788052":
+        - textbox: "387788052"
+      - cell
+    - row:
+      - cell
+    - 'row "Username: Norwood.Weber12919"':
+      - cell "Username:"
+      - cell "Norwood.Weber12919":
+        - textbox: Norwood.Weber12919
+      - cell
+    - 'row "Password: hk$2mg0F&g"':
+      - cell "Password:"
+      - cell "hk$2mg0F&g":
+        - textbox: hk$2mg0F&g
+      - cell
+    - 'row "Confirm: hk$2mg0F&g"':
+      - cell "Confirm:"
+      - cell "hk$2mg0F&g":
+        - textbox: hk$2mg0F&g
+      - cell
+    - row "Register":
+      - cell
+      - cell "Register":
+        - button "Register"
+- list:
+  - listitem:
+    - link "Home":
+      - /url: index.htm
+    - text: "|"
+  - listitem:
+    - link "About Us":
+      - /url: about.htm
+    - text: "|"
+  - listitem:
+    - link "Services":
+      - /url: services.htm
+    - text: "|"
+  - listitem:
+    - link "Products":
+      - /url: http://www.parasoft.com/jsp/products.jsp
+    - text: "|"
+  - listitem:
+    - link "Locations":
+      - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+    - text: "|"
+  - listitem:
+    - link "Forum":
+      - /url: http://forums.parasoft.com/
+    - text: "|"
+  - listitem:
+    - link "Site Map":
+      - /url: sitemap.htm
+    - text: "|"
+  - listitem:
+    - link "Contact Us":
+      - /url: contact.htm
+- paragraph: © Parasoft. All rights reserved.
+- list:
+  - listitem: "Visit us at:"
+  - listitem:
+    - link "www.parasoft.com":
+      - /url: http://www.parasoft.com/
+```

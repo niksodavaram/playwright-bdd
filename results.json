@@ -1,0 +1,320 @@
+{
+  "config": {
+    "configFile": "/home/nik/parabank-playwright-bdd/playwright.config.ts",
+    "rootDir": "/home/nik/parabank-playwright-bdd",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": {},
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "results.xml"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results.json"
+        }
+      ],
+      [
+        "/home/nik/parabank-playwright-bdd/node_modules/allure-playwright/dist/cjs/index.js",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/home/nik/parabank-playwright-bdd/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/nik/parabank-playwright-bdd",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.54.2",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "src/__tests__/customer.home.spec.ts",
+      "file": "src/__tests__/customer.home.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Register and Login and navigate to Home page",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12953,
+                  "error": {
+                    "message": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: locator('p.smalltext')\nExpected string: \u001b[32m\"p.smallText b\"\u001b[39m\nReceived: <element(s) not found>\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('p.smalltext')\u001b[22m\n",
+                    "stack": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: locator('p.smalltext')\nExpected string: \u001b[32m\"p.smallText b\"\u001b[39m\nReceived: <element(s) not found>\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('p.smalltext')\u001b[22m\n\n    at RegisterPage.registerCustomer (/home/nik/parabank-playwright-bdd/src/pages/customerRegistrationPage.ts:36:56)\n    at /home/nik/parabank-playwright-bdd/src/__tests__/customer.home.spec.ts:19:33",
+                    "location": {
+                      "file": "/home/nik/parabank-playwright-bdd/src/pages/customerRegistrationPage.ts",
+                      "column": 56,
+                      "line": 36
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39msrc/pages/customerRegistrationPage.ts:36\n\n\u001b[0m \u001b[90m 34 |\u001b[39m         \u001b[90m// Verify Successful registraion by checking the small text Welcome\u001b[39m\n \u001b[90m 35 |\u001b[39m         \u001b[36mconst\u001b[39m smallTextWelcome \u001b[33m=\u001b[39m \u001b[32m`p.smallText b`\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m`p.smalltext`\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(smallTextWelcome)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m\n \u001b[90m 38 |\u001b[39m         \u001b[36mreturn\u001b[39m {username\u001b[33m:\u001b[39m customerData\u001b[33m.\u001b[39musername\u001b[33m,\u001b[39m password\u001b[33m:\u001b[39m customerData\u001b[33m.\u001b[39mpassword }\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/nik/parabank-playwright-bdd/src/pages/customerRegistrationPage.ts",
+                        "column": 56,
+                        "line": 36
+                      },
+                      "message": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: locator('p.smalltext')\nExpected string: \u001b[32m\"p.smallText b\"\u001b[39m\nReceived: <element(s) not found>\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('p.smalltext')\u001b[22m\n\n\n\u001b[90m   at \u001b[39msrc/pages/customerRegistrationPage.ts:36\n\n\u001b[0m \u001b[90m 34 |\u001b[39m         \u001b[90m// Verify Successful registraion by checking the small text Welcome\u001b[39m\n \u001b[90m 35 |\u001b[39m         \u001b[36mconst\u001b[39m smallTextWelcome \u001b[33m=\u001b[39m \u001b[32m`p.smallText b`\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m`p.smalltext`\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(smallTextWelcome)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m\n \u001b[90m 38 |\u001b[39m         \u001b[36mreturn\u001b[39m {username\u001b[33m:\u001b[39m customerData\u001b[33m.\u001b[39musername\u001b[33m,\u001b[39m password\u001b[33m:\u001b[39m customerData\u001b[33m.\u001b[39mpassword }\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m\u001b[0m\n\u001b[2m    at RegisterPage.registerCustomer (/home/nik/parabank-playwright-bdd/src/pages/customerRegistrationPage.ts:36:56)\u001b[22m\n\u001b[2m    at /home/nik/parabank-playwright-bdd/src/__tests__/customer.home.spec.ts:19:33\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-07T15:09:22.994Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/nik/parabank-playwright-bdd/test-results/src-__tests__-customer.hom-e5cb1-n-and-navigate-to-Home-page/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/nik/parabank-playwright-bdd/src/pages/customerRegistrationPage.ts",
+                    "column": 56,
+                    "line": 36
+                  }
+                },
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11473,
+                  "error": {
+                    "message": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: locator('p.smalltext')\nExpected string: \u001b[32m\"p.smallText b\"\u001b[39m\nReceived: <element(s) not found>\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('p.smalltext')\u001b[22m\n",
+                    "stack": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: locator('p.smalltext')\nExpected string: \u001b[32m\"p.smallText b\"\u001b[39m\nReceived: <element(s) not found>\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('p.smalltext')\u001b[22m\n\n    at RegisterPage.registerCustomer (/home/nik/parabank-playwright-bdd/src/pages/customerRegistrationPage.ts:36:56)\n    at /home/nik/parabank-playwright-bdd/src/__tests__/customer.home.spec.ts:19:33",
+                    "location": {
+                      "file": "/home/nik/parabank-playwright-bdd/src/pages/customerRegistrationPage.ts",
+                      "column": 56,
+                      "line": 36
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39msrc/pages/customerRegistrationPage.ts:36\n\n\u001b[0m \u001b[90m 34 |\u001b[39m         \u001b[90m// Verify Successful registraion by checking the small text Welcome\u001b[39m\n \u001b[90m 35 |\u001b[39m         \u001b[36mconst\u001b[39m smallTextWelcome \u001b[33m=\u001b[39m \u001b[32m`p.smallText b`\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m`p.smalltext`\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(smallTextWelcome)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m\n \u001b[90m 38 |\u001b[39m         \u001b[36mreturn\u001b[39m {username\u001b[33m:\u001b[39m customerData\u001b[33m.\u001b[39musername\u001b[33m,\u001b[39m password\u001b[33m:\u001b[39m customerData\u001b[33m.\u001b[39mpassword }\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/nik/parabank-playwright-bdd/src/pages/customerRegistrationPage.ts",
+                        "column": 56,
+                        "line": 36
+                      },
+                      "message": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: locator('p.smalltext')\nExpected string: \u001b[32m\"p.smallText b\"\u001b[39m\nReceived: <element(s) not found>\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('p.smalltext')\u001b[22m\n\n\n\u001b[90m   at \u001b[39msrc/pages/customerRegistrationPage.ts:36\n\n\u001b[0m \u001b[90m 34 |\u001b[39m         \u001b[90m// Verify Successful registraion by checking the small text Welcome\u001b[39m\n \u001b[90m 35 |\u001b[39m         \u001b[36mconst\u001b[39m smallTextWelcome \u001b[33m=\u001b[39m \u001b[32m`p.smallText b`\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m`p.smalltext`\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(smallTextWelcome)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m\n \u001b[90m 38 |\u001b[39m         \u001b[36mreturn\u001b[39m {username\u001b[33m:\u001b[39m customerData\u001b[33m.\u001b[39musername\u001b[33m,\u001b[39m password\u001b[33m:\u001b[39m customerData\u001b[33m.\u001b[39mpassword }\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m\u001b[0m\n\u001b[2m    at RegisterPage.registerCustomer (/home/nik/parabank-playwright-bdd/src/pages/customerRegistrationPage.ts:36:56)\u001b[22m\n\u001b[2m    at /home/nik/parabank-playwright-bdd/src/__tests__/customer.home.spec.ts:19:33\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-08-07T15:09:36.920Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/nik/parabank-playwright-bdd/test-results/src-__tests__-customer.hom-e5cb1-n-and-navigate-to-Home-page-retry1/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/nik/parabank-playwright-bdd/src/pages/customerRegistrationPage.ts",
+                    "column": 56,
+                    "line": 36
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "4620e871ecd2744b37c3-9930ce001e9ba3e1670e",
+          "file": "src/__tests__/customer.home.spec.ts",
+          "line": 8,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "src/__tests__/customer.login.spec.ts",
+      "file": "src/__tests__/customer.login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login Page",
+          "file": "src/__tests__/customer.login.spec.ts",
+          "line": 8,
+          "column": 15,
+          "specs": [
+            {
+              "title": "should login successfully with valid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/home/nik/parabank-playwright-bdd/src/__tests__/customer.login.spec.ts",
+                        "line": 8,
+                        "column": 15
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/home/nik/parabank-playwright-bdd/src/__tests__/customer.login.spec.ts",
+                        "line": 9,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-07T15:09:22.360Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "2067dd73db7e8763b7d9-c118b3b3fa503a092c56",
+              "file": "src/__tests__/customer.login.spec.ts",
+              "line": 9,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "src/__tests__/customer.registration.spec.ts",
+      "file": "src/__tests__/customer.registration.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Register a new customer",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "location": {
+                    "file": "/home/nik/parabank-playwright-bdd/src/__tests__/customer.registration.spec.ts",
+                    "line": 5,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": -1,
+                  "parallelIndex": -1,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-07T15:09:22.371Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "516b2b2b8fa87c7bc0fe-39d5a38c6d43b5d1279e",
+          "file": "src/__tests__/customer.registration.spec.ts",
+          "line": 5,
+          "column": 6
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-08-07T15:09:22.047Z",
+    "duration": 26665.467,
+    "expected": 0,
+    "skipped": 2,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

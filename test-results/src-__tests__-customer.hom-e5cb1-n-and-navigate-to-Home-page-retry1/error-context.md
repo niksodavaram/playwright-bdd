@@ -1,0 +1,153 @@
+# Page snapshot
+
+```yaml
+- link:
+  - /url: admin.htm
+  - img
+- link "ParaBank":
+  - /url: index.htm
+  - img "ParaBank"
+- paragraph: Experience the difference
+- list:
+  - listitem: Solutions
+  - listitem:
+    - link "About Us":
+      - /url: about.htm
+  - listitem:
+    - link "Services":
+      - /url: services.htm
+  - listitem:
+    - link "Products":
+      - /url: http://www.parasoft.com/jsp/products.jsp
+  - listitem:
+    - link "Locations":
+      - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+  - listitem:
+    - link "Admin Page":
+      - /url: admin.htm
+- list:
+  - listitem:
+    - link "home":
+      - /url: index.htm
+  - listitem:
+    - link "about":
+      - /url: about.htm
+  - listitem:
+    - link "contact":
+      - /url: contact.htm
+- heading "Customer Login" [level=2]
+- paragraph: Username
+- textbox
+- paragraph: Password
+- textbox
+- button "Log In"
+- paragraph:
+  - link "Forgot login info?":
+    - /url: lookup.htm
+- paragraph:
+  - link "Register":
+    - /url: register.htm
+- heading "Signing up is easy!" [level=1]
+- paragraph: If you have an account with us you can sign-up for free instant online access. You will have to provide some personal information.
+- table:
+  - rowgroup:
+    - 'row "First Name: Arne"':
+      - cell "First Name:"
+      - cell "Arne":
+        - textbox: Arne
+      - cell
+    - 'row "Last Name: Kovacek"':
+      - cell "Last Name:"
+      - cell "Kovacek":
+        - textbox: Kovacek
+      - cell
+    - 'row "Address: 810 Bettie Rue"':
+      - cell "Address:"
+      - cell "810 Bettie Rue":
+        - textbox: 810 Bettie Rue
+      - cell
+    - 'row "City: Mistychester"':
+      - cell "City:"
+      - cell "Mistychester":
+        - textbox: Mistychester
+      - cell
+    - 'row "State: Indiana"':
+      - cell "State:"
+      - cell "Indiana":
+        - textbox: Indiana
+      - cell
+    - 'row "Zip Code: 07280"':
+      - cell "Zip Code:"
+      - cell "07280":
+        - textbox: "07280"
+      - cell
+    - 'row "Phone #: 1-965-686-8095 x53893"':
+      - 'cell "Phone #:"'
+      - cell "1-965-686-8095 x53893":
+        - textbox: 1-965-686-8095 x53893
+      - cell
+    - 'row "SSN: 871259567"':
+      - cell "SSN:"
+      - cell "871259567":
+        - textbox: "871259567"
+      - cell
+    - row:
+      - cell
+    - 'row "Username: Arne.Kovacek938 This username already exists."':
+      - cell "Username:"
+      - cell "Arne.Kovacek938":
+        - textbox: Arne.Kovacek938
+      - cell "This username already exists."
+    - row "Password:":
+      - cell "Password:"
+      - cell:
+        - textbox
+      - cell
+    - row "Confirm:":
+      - cell "Confirm:"
+      - cell:
+        - textbox
+      - cell
+    - row "Register":
+      - cell
+      - cell "Register":
+        - button "Register"
+- list:
+  - listitem:
+    - link "Home":
+      - /url: index.htm
+    - text: "|"
+  - listitem:
+    - link "About Us":
+      - /url: about.htm
+    - text: "|"
+  - listitem:
+    - link "Services":
+      - /url: services.htm
+    - text: "|"
+  - listitem:
+    - link "Products":
+      - /url: http://www.parasoft.com/jsp/products.jsp
+    - text: "|"
+  - listitem:
+    - link "Locations":
+      - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+    - text: "|"
+  - listitem:
+    - link "Forum":
+      - /url: http://forums.parasoft.com/
+    - text: "|"
+  - listitem:
+    - link "Site Map":
+      - /url: sitemap.htm
+    - text: "|"
+  - listitem:
+    - link "Contact Us":
+      - /url: contact.htm
+- paragraph: © Parasoft. All rights reserved.
+- list:
+  - listitem: "Visit us at:"
+  - listitem:
+    - link "www.parasoft.com":
+      - /url: http://www.parasoft.com/
+```

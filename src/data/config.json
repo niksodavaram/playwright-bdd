@@ -1,0 +1,6 @@
+{
+  "baseUrl": {
+    "dev": "https://dev.parabank.parasoft.com/parabank/index.htm",
+    "test": "https://parabank.parasoft.com/parabank/index.htm"
+  }
+}

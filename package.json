@@ -1,0 +1,47 @@
+{
+  "name": "parabank-playwright-bdd",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "type": "module",
+  "lint-staged": {
+    "*.ts": [
+      "eslint --fix",
+      "prettier --write",
+      "tsc --noEmit"
+    ]
+  },
+  "scripts": {
+    "test:bdd": "cucumber-js",
+    "test:report": "cucumber-js --format html:reports/cucumber-report.html",
+    "test": "playwright test",
+    "lint": "eslint src/ --ext .ts,.js",
+    "format": "prettier --write .",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.1.0",
+    "@eslint/js": "^9.32.0",
+    "@playwright/test": "^1.54.2",
+    "@types/jquery": "^3.5.32",
+    "@types/node": "^24.2.0",
+    "@types/typescript": "^2.0.0",
+    "allure-playwright": "^3.3.3",
+    "cucumber-html-reporter": "^7.2.0",
+    "eslint": "^9.32.0",
+    "globals": "^16.3.0",
+    "husky": "^8.0.0",
+    "jiti": "^2.5.1",
+    "mocha": "^11.7.1",
+    "playwright": "^1.54.2",
+    "playwright-coverage": "^0.0.1-security",
+    "playwright-expect": "^0.1.2",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.39.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0"
+  }
+}
